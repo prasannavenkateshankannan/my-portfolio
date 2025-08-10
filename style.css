@@ -1,0 +1,158 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html,body{
+    height:100%;
+}
+html,body {
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    
+    
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    padding: 10px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+nav ul li a:hover {
+    background: #555;
+    border-radius: 5px;
+}
+
+/* Sections */
+.section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+    flex:1;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Profile Picture */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Career Objective */
+.career-objective {
+    font-size: 1.1em;
+    margin: 20px 0;
+}
+
+/* Contact Info */
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 20px;
+    
+}
+
+/* Lists */
+ul {
+    list-style: square inside;
+    margin-top: 15px;
+}
+
+/* Project Cards */
+.project {
+    background: #fff;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #007BFF;
+}
+
+
+
+/* ===== Responsive Design ===== */
+
+/* Tablet Screens */
+@media screen and (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 8px 0;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+    }
+
+    .career-objective {
+        font-size: 1em;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.4em;
+    }
+
+    h3 {
+        font-size: 1em;
+    }
+
+    nav ul li a {
+        padding: 6px 12px;
+        font-size: 0.9em;
+    }
+
+    footer {
+        font-size: 0.8em;
+    }
+}
